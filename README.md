@@ -1,6 +1,6 @@
 <a href="https://github.com/Sudhanshub27/Sudhanshub27">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="card_dark.svg?v=1795981459">
-    <img alt="Sudhanshu Batra's GitHub Profile README" src="card_light.svg?v=1795981459">
+    <source media="(prefers-color-scheme: dark)" srcset="card_dark.svg?v=1796002991">
+    <img alt="Sudhanshu Batra's GitHub Profile README" src="card_light.svg?v=1796002991">
   </picture>
 </a>
